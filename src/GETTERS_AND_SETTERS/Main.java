@@ -6,18 +6,22 @@ public static void main(String[] args) {
         
         System.out.println("--- PRUEBA DE ENCAPSULAMIENTO ---");
         
-        // Creamos la persona enviando los datos
+     // --- 1. PRUEBA PERSONA ---
+        System.out.println("========== 1. PERSONA ==========");
         Persona p1 = new Persona("Ana", "García", 25);
+        System.out.println("Nombre: " + p1.getNombre() + " | Edad: " + p1.getEdad());
+        System.out.println("Intentando poner edad negativa...");
+        p1.setEdad(-10); // Debe bloquearlo y poner 0
         
-        // Usamos los GET para leer los datos que están privados
-        System.out.println("Nombre: " + p1.getNombre());
-        System.out.println("Edad: " + p1.getEdad());
-
-        System.out.println("\n--- PROBANDO LA VALIDACIÓN ---");
         
-        // Intentamos ponerle una edad negativa usando el SET
-        p1.setEdad(-10); 
+     // --- 2. PRUEBA PRODUCTO ---
+        System.out.println("\n========== 2. PRODUCTO ==========");
+        Producto prod = new Producto("A01", "Mouse", -10.0, 5); // Precio inválido
+        prod.vender(10); // Falla porque solo hay 5
+        prod.vender(3);  // Venta exitosa
         
-        System.out.println("Edad después del intento: " + p1.getEdad());
+        
+        
     }
 }
+
