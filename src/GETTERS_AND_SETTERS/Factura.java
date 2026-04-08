@@ -1,4 +1,4 @@
-package GETTERS_AND_SETTERS;
+ package GETTERS_AND_SETTERS;
 
 public class Factura {
 
