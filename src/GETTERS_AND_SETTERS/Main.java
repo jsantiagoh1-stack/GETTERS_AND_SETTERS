@@ -52,6 +52,22 @@ public static void main(String[] args) {
         Reloj relojBueno = new Reloj(14, 30, 15);
         System.out.println("Hora validada (buenos datos): " + relojBueno.mostrarHora());
         
+     // --- 8. PRUEBA CONTACTO ---
+        System.out.println("\n========== 8. CONTACTO ==========");
+        Contacto contacto = new Contacto("Pedro", "123", "pedro.com"); // Datos malos
+        contacto.mostrarContacto();
+        
+        // --- 9. PRUEBA JUGADOR ---
+        System.out.println("\n========== 9. JUGADOR ==========");
+        Jugador jug = new Jugador("GamerPro");
+        jug.actualizarPuntaje(500); // Fija récord
+        jug.actualizarPuntaje(400); // No lo supera
+        jug.actualizarPuntaje(800); // Nuevo récord
+        
+        // --- 10. PRUEBA FACTURA ---
+        System.out.println("\n========== 10. FACTURA ==========");
+        Factura fac = new Factura("F-001", "Monitor 4K", 2, 1500.0);
+        fac.mostrarFactura();
         
     }
 }
