@@ -44,6 +44,15 @@ public static void main(String[] args) {
         termo.setCelsius(-300); // Temperatura inválida
         termo.setCelsius(25);   // Temperatura válida
         System.out.println("25 °C equivalen a " + termo.getFahrenheit() + " °F");
+        
+     // --- 7. PRUEBA RELOJ ---
+        System.out.println("\n========== 7. RELOJ ==========");
+        Reloj relojMalo = new Reloj(25, 70, -5); // Todo inválido
+        System.out.println("Hora validada (malos datos): " + relojMalo.mostrarHora());
+        Reloj relojBueno = new Reloj(14, 30, 15);
+        System.out.println("Hora validada (buenos datos): " + relojBueno.mostrarHora());
+        
+        
     }
 }
 
