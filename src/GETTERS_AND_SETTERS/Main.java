@@ -21,6 +21,13 @@ public static void main(String[] args) {
         prod.vender(3);  // Venta exitosa
         
         
+     // --- 3. PRUEBA CUENTA BANCARIA ---
+        System.out.println("\n========== 3. CUENTA BANCARIA ==========");
+        CuentaBancaria cuenta = new CuentaBancaria("Walter", 500.0, 1234);
+        cuenta.retirar(100.0, 9999); // Falla por PIN
+        cuenta.retirar(1000.0, 1234); // Falla por saldo
+        cuenta.retirar(150.0, 1234); // Retiro exitoso
+        
         
     }
 }
