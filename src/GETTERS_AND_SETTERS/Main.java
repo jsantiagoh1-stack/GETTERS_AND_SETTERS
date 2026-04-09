@@ -38,6 +38,12 @@ public static void main(String[] args) {
         Estudiante est = new Estudiante("A01", "Luis", 90);
         System.out.println("El estudiante " + est.esBecado() + " tiene beca (true/false): " + est.esBecado());
         
+     // --- 6. PRUEBA TERMÓMETRO ---
+        System.out.println("\n========== 6. TERMÓMETRO ==========");
+        Termometro termo = new Termometro();
+        termo.setCelsius(-300); // Temperatura inválida
+        termo.setCelsius(25);   // Temperatura válida
+        System.out.println("25 °C equivalen a " + termo.getFahrenheit() + " °F");
     }
 }
 
