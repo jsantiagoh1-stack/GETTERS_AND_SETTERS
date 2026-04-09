@@ -28,6 +28,10 @@ public static void main(String[] args) {
         cuenta.retirar(1000.0, 1234); // Falla por saldo
         cuenta.retirar(150.0, 1234); // Retiro exitoso
         
+     // --- 4. PRUEBA CURSO ---
+        System.out.println("\n========== 4. CURSO ==========");
+        Curso curso = new Curso("Java", 80, 150, 70); // 150 es nota inválida
+        System.out.println("Promedio final: " + curso.promedio() + " - " + curso.estado());
         
     }
 }
