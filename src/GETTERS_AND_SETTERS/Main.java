@@ -33,6 +33,11 @@ public static void main(String[] args) {
         Curso curso = new Curso("Java", 80, 150, 70); // 150 es nota inválida
         System.out.println("Promedio final: " + curso.promedio() + " - " + curso.estado());
         
+     // --- 5. PRUEBA ESTUDIANTE ---
+        System.out.println("\n========== 5. ESTUDIANTE ==========");
+        Estudiante est = new Estudiante("A01", "Luis", 90);
+        System.out.println("El estudiante " + est.esBecado() + " tiene beca (true/false): " + est.esBecado());
+        
     }
 }
 
